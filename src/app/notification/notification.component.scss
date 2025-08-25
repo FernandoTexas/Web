@@ -1,0 +1,45 @@
+.notificacao-container {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+}
+
+.notificacao-container h3 {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.notificacao-item {
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+}
+
+.notificacao-conteudo strong {
+  display: block;
+  font-size: 1rem;
+  color: #222;
+}
+
+.notificacao-conteudo p {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.sem-notificacao {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  padding: 1rem;
+}
+
+button {
+  position: relative;
+  font-size: 24px;
+  color: #333;
+}

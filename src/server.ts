@@ -29,6 +29,7 @@ const angularApp = new AngularNodeAppEngine();
 /**
  * Serve static files from /browser
  */
+console.log('🟢 Iniciando main.server.mjs...');
 app.use(
   express.static(browserDistFolder, {
     maxAge: '1y',

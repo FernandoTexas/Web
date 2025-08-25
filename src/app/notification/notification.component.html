@@ -1,0 +1,18 @@
+<div class="notificacao-container">
+  <h3>🔔 Minhas Notificações</h3>
+
+  <ul *ngIf="notificacoes?.length; else semNotificacoes">
+    <li *ngFor="let item of notificacoes" class="notificacao-item">
+      <div class="notificacao-conteudo">
+        <strong>{{ item.titulo }}</strong>
+        <p>{{ item.mensagem }}</p>
+      </div>
+    </li>
+  </ul>
+
+  <ng-template #semNotificacoes>
+    <div class="sem-notificacao">
+      <p>📭 Você não tem notificações no momento.</p>
+    </div>
+  </ng-template>
+</div>
